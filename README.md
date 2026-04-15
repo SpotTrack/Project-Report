@@ -40,3 +40,13 @@ U202413214 - Cataño Zárate, Jesús Miguel
 *Abril, 2026*
 
 </div>
+
+---
+
+# Registro de Versiones del Informe
+
+| Versión | Fecha | Autor | Descripción de modificación |
+|--------|------|------|-----------------------------|
+| | | | |
+
+---
