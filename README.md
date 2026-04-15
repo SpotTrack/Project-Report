@@ -33,7 +33,7 @@ Documentación oficial e Informe de Proyecto colaborativo para el modelo de nego
 
 ## Integrantes
 
-
+U202413214 - Cataño Zárate, Jesús Miguel
 
 ---
 
